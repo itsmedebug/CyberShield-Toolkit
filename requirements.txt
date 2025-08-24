@@ -1,0 +1,9 @@
+streamlit
+plotly
+python-whois
+dnspython
+requests
+pwnedpasswords
+scikit-learn  
+pandas        
+tldextract    

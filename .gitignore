@@ -1,0 +1,10 @@
+# Virtual Environment - Isko kabhi upload nahi karte
+venv/
+.venv/
+
+# Python ki temporary cache files
+__pycache__/
+*.pyc
+
+# Secret files - API keys waali file ko hamesha ignore karein
+config.py
